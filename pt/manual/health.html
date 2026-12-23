@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saúde e bem-estar | TPMaT - Transport Phenomena in Materials Team</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <link rel="shortcut icon" href="../../images/favicon.png"/>
+
+  <!-- OpenGraph social media card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Saúde e bem-estar | TPMaT - Transport Phenomena in Materials Team" />
+  <meta property="og:description" content="Sua prioridade deve ser sempre a sua saúde, segurança e bem-estar. Nenhum projeto, artigo, financiamento ou colaboração é mais importante do que isso. Manual do Computer-Oriented Geoscience Lab..." />
+  <meta property="og:image" content="http://tpmatlab.github.io//images/thumbnail.jpg" />
+  <meta property="og:url" content="http://tpmatlab.github.io//pt/manual/health.html" />
+
+  <!-- Atkinson Hyperlegible fonts -->
+  <link rel="stylesheet" href="../../pkg/atkinson-hyperlegible-next/font.css" />
+  <link rel="stylesheet" href="../../pkg/atkinson-hyperlegible-mono/font.css" />
+
+  <!-- FontAwsome icons -->
+  <link rel="stylesheet" href="../../pkg/fontawesome/css/all.css">
+
+  <!-- Academicons icons -->
+  <link rel="stylesheet" href="../../pkg/academicons-1.9.6/css/academicons.min.css">
+
+  <!-- Andy Bell's CSS reset -->
+  <link rel="stylesheet" href="../../css/reset.css" />
+
+  <!-- Main CSS stylesheet -->
+  <link rel="stylesheet" href="../../css/style.css">
+
+</head>
+
+<body>
+<canvas id="canvas"></canvas>
+
+  <header>
+    <div class="spread content-wide">
+      <a href="../index.html">
+        <img class="brand" src="../../images/tpmat-banner-light-pt.svg" alt="TPMaT - Transport Phenomena in Materials Team">
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+        <i class="fa fa-bars nav-icon-open" aria-hidden="true"></i>
+        <i class="fa fa-xmark nav-icon-close" aria-hidden="true"></i>
+      </label>
+      <nav aria-label="Main">
+        <ul class="list-inline" role="list">
+            <li>
+              <a class=""  href="../"><i class="fa fa-home"></i> Início</a>
+            </li>
+            <li>
+              <a class=""  href="../news/"><i class="fa fa-newspaper"></i> Notícias</a>
+            </li>
+            <li>
+              <a class=""  href="../team/"><i class="fa fa-users"></i> Equipe</a>
+            </li>
+            <li>
+              <a class=""  href="../research/"><i class="fa fa-flask"></i> Pesquisa</a>
+            </li>
+            <li>
+              <a class="active" aria-current="page" href="."><i class="fa fa-book"></i> Manual</a>
+            </li>
+          <li class="lang-selector">
+            <span class="lang-current"><img style="height: auto;" src="/images/flags/pt.svg" alt="PT flag">PT</span>
+            <a class="lang-alt" href="../../en/manual/health.html" aria-label="Switch language"><img style="height: auto;" src="/images/flags/en.svg" alt="EN flag">EN</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flow">
+    <div class="content flow extra-space">
+ <div class="column-container flow">
+    <div class="column-body flow">
+      <h1><i class="fa-solid fa-hand-holding-medical title-fa"></i>Saúde e bem-estar</h1>
+      <div class="lead">
+<p><em><strong>Sua prioridade deve ser sempre a sua saúde, segurança e bem-estar.</strong></em>
+<em>Nenhum projeto, artigo, financiamento ou colaboração é mais importante do que
+isso.</em></p>
+<div style="text-align: right;">
+    <a href="https://www.compgeolab.org/manual/health.html"><i>Manual do Computer-Oriented Geoscience Lab</i></a>
+</div>
+</div>
+<h2 id="infraestrutura-de-saúde-em-são-carlos">Infraestrutura de saúde em São Carlos</h2>
+<ul>
+<li><a href="https://www.srinter.ufscar.br/en/useful-information/medical-care-campus-ambulatory-and-public-hospitals-upas">UPAs (Unidades de Pronto Atendimento)</a>:
+São o primeiro lugar a procurar em uma urgência. O atendimento é gratuito, 24h
+por dia e sem encaminhamento. A ordem depende da gravidade, então casos leves
+podem esperar mais. Se for necessário, a própria UPA encaminha você a um
+hospital. Leve um documento com foto e, se tiver, o cartão do SUS. <strong>Em casos
+graves ou se não for possível se locomover, ligue para o SAMU (192).</strong> São
+Carlos tem três UPAs:
+<ul>
+<li><strong>Santa Felícia</strong>: Rua João Navarro Siquerolli, s/n</li>
+<li><strong>Vila Prado</strong>: Avenida Grécia, 229</li>
+<li><strong>Cidade Aracy</strong>: Rua Reinaldo Pizzani, 357</li>
+</ul>
+</li>
+<li><strong>UBS e USF (Unidades Básicas de Saúde e Unidades de Saúde da Família)</strong>:
+São o lugar certo para o que não é urgente: consultas de rotina, vacinas,
+curativos e encaminhamento a especialistas. Também são uma porta de entrada
+para cuidados de saúde mental pelo SUS. O atendimento é gratuito, geralmente
+em dias úteis e no horário comercial. Cada unidade atende os moradores da sua
+região, então descubra qual é a sua e faça o cadastro <strong>antes de precisar</strong>,
+levando documento com foto, CPF, comprovante de endereço e, se tiver, o cartão
+do SUS. Para saber qual é a sua unidade, ligue para a Secretaria Municipal de
+Saúde: (16) 3362-1350;</li>
+<li><a href="https://www.santacasasaocarlos.com.br/">Santa Casa de São Carlos</a>:
+É o principal hospital da cidade para casos graves. Pelo SUS, o acesso à
+urgência costuma ser por encaminhamento de uma UPA ou pelo SAMU (192). Fica na
+Rua Paulino Botelho de Abreu Sampaio, 573.
+Telefone: (16) 3509-1100.</li>
+<li><a href="https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-sudeste/hu-ufscar">Hospital Universitário</a>:
+Hospital público e gratuito, com pronto atendimento 24h, em geral mediante
+encaminhamento. Em uma urgência, procure uma UPA ou ligue para o SAMU (192);</li>
+<li><a href="https://cepe.usp.br/">DeEsp</a>: O departamento de esportes da universidade
+oferece diversas atividades gratuitas nas quais você pode se inscrever, além de
+várias piscinas e quadras esportivas que também podem ser usadas. O campus da
+UFSCar também tem vários pontos de escalada e um muro de escalada de uso
+gratuito;</li>
+<li><a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/suicidio-prevencao">Ministério da Saúde - Suicídio (Prevenção)</a>:
+O site do Ministério da Saúde reúne recursos para a prevenção do suicídio e
+informações sobre como obter ajuda para questões de saúde mental;</li>
+<li><a href="https://cvv.org.br/">Centro de Valorização da Vida</a>: Oferece apoio 24h por
+telefone, chat, e-mail e presencialmente (o único posto em São Carlos fica na
+<a href="https://share.google/UO1GDR28EVA2yL6OX">Vila Prado</a>).</li>
+</ul>
+<h2 id="lazer-em-são-carlos">Lazer em São Carlos</h2>
+<p>São Carlos é uma cidade pequena do interior e, embora as opções sejam limitadas,
+ainda há o que fazer pela cidade, muitas vezes de graça. Aqui vão algumas dicas.</p>
+<ul>
+<li>Os ônibus são gratuitos nos fins de semana. Você pode pegar quantos quiser, e
+eles geralmente não ficam tão cheios quanto nos dias úteis;</li>
+<li>O <a href="https://www.instagram.com/parqueecologicosaocarlos/">Parque Ecológico de São Carlos</a>
+é um parque gratuito com zoológico, um ótimo lugar para ver animais incríveis
+e fazer um piquenique. Além disso, é vizinho do campus da UFSCar;</li>
+<li>O <a href="https://cdcc.usp.br/observatorio/">Centro de Divulgação de Astronomia</a> é um
+observatório e centro de astronomia gratuito, aberto ao público nas noites de
+fim de semana e em eventos astronômicos especiais;</li>
+<li>O <a href="https://www.sescsp.org.br/">SESC São Carlos</a> recebe exposições de arte,
+peças de teatro e shows. As exposições costumam ser gratuitas. Também há
+quadras esportivas e muitas atividades gratuitas para crianças;</li>
+<li>O <a href="https://maps.app.goo.gl/Z4r9D4K2zTdUj21T8">Parque do Kartódromo</a> é um
+parque gratuito com áreas dedicadas a caminhada e corrida. Também é um lugar
+agradável para fazer piquenique, conhecer pets e aproveitar o ar livre. Fica
+na Cidade Jardim, bairro ao lado do Campus I da USP.</li>
+</ul>
+
+      <hr>
+      <blockquote>
+      <p><strong>Crédito e termos de reuso:</strong> Esse manual é adaptado a partir do <a target="_blank" href="https://www.compgeolab.org/manual/">Computer-Oriented Geoscience Lab manual</a>, que é licenciado
+<a target="_blank" href="https://creativecommons.org/licenses/by/4.0/">Creative
+Commons Attribution 4.0 International (CC BY 4.0)</a>. O conteúdo deste manual também está disponível sob a mesma <a target="_blank" href="https://creativecommons.org/licenses/by/4.0">licença</a>.
+</p>
+      </blockquote>
+    </div>
+    <div class="column-nav flow">
+      <nav class="flow" aria-label="Manual">
+          <p class="text-bold font-large">
+            <i class="fas fa-list fa-sm" aria-hidden="true"></i>
+            Valores
+          </p>
+          <ol class="flow">
+                <li><a href="coc.html"><i class="fa-solid fa-scroll title-fa"></i>Código de conduta</a></li>
+                <li><a href="open-science.html"><i class="ai ai-osf title-fa"></i>Open science <i class="fa-solid fa-person-digging building-color"></i></a></li>
+                <li><a href="expectations.html"><i class="fa-solid fa-people-carry-box title-fa"></i>Expectativas</a></li>
+                <li><a href="authorship.html"><i class="fa-solid fa-file-signature title-fa"></i>Política de autoria <i class="fa-solid fa-person-digging building-color"></i></a></li>
+          </ol>
+          <p class="text-bold font-large">
+            <i class="fas fa-list fa-sm" aria-hidden="true"></i>
+            Guias práticos
+          </p>
+          <ol class="flow">
+                <li><a href="join.html"><i class="fa-solid fa-people-robbery title-fa"></i>Entrando no time  <i class="fa-solid fa-person-digging building-color"></i></a></li>
+                <li><a href="getting-started.html"><i class="fa-solid fa-flag-checkered title-fa"></i>Primeiros passos <i class="fa-solid fa-person-digging building-color"></i></a></li>
+                <li><a href="communication.html"><i class="fa-solid fa-paper-plane title-fa"></i>Comunicação <i class="fa-solid fa-person-digging building-color"></i></a></li>
+                <li class="active"><a aria-current="page" href="health.html"><i class="fa-solid fa-hand-holding-medical title-fa"></i>Saúde e bem-estar </a></li>
+                <li><a href="computing.html"><i class="fa-solid fa-laptop-code title-fa"></i>Configurando o PC <i class="fa-solid fa-person-digging building-color"></i></a></li>
+                <li><a href="resources.html"><i class="fa-solid fa-link title-fa"></i>Recursos interessantes <i class="fa-solid fa-person-digging building-color"></i></a></li>
+          </ol>
+        <div class="extra-space-xs">
+          <a aria-current="page" href="index.html">
+            <i class="fas fa-arrow-left fa-sm" aria-hidden="true"></i>
+            Voltar ao manual
+          </a>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+
+
+
+<div class="callout" style="font-size: 1rem;"><i class="fa fa-info-circle" aria-hidden="true"></i>&thinsp;<b>O fundo desta página é inspirado na microestrutura dos materiais, usando um diagrama de Voronoi para representar a evolução dos contornos de grão.</b></div>
+
+
+<script>
+const canvas = document.getElementById('canvas');
+const ctx = canvas.getContext('2d');
+
+let width, height;
+let points = [];
+const pointsFor = () => Math.round(width * height / 7900 * 2);
+let speed = 4;      // 1-20 slider -> scaled down
+let lineWidthUI = 8;
+let useAccent = false;
+
+// TPMaT logo-derived accent palette (used sparingly, low opacity)
+const accentColors = ['#E8322A', '#2F6FE0', '#4CAF6E', '#F5B921'];
+
+// Neutral palette in the CompGeoLab spirit
+const bgFill = '#ffffff';
+// const cellFillA = '#ffffff';
+// const cellFillB = '#ffffff';
+const cellFillA = '#ffffff';
+const cellFillB = 'rgba(30,144,255,0.05)';
+const strokeColor = 'rgba(30,30,30,0.08)';
+
+function resize() {
+  width = window.innerWidth;
+  height = window.innerHeight;
+  canvas.width = width * devicePixelRatio;
+  canvas.height = height * devicePixelRatio;
+  canvas.style.width = width + 'px';
+  canvas.style.height = height + 'px';
+  ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
+}
+
+function makePoint() {
+  const angle = Math.random() * Math.PI * 2;
+  return {
+    x: Math.random() * width,
+    y: Math.random() * height,
+    vx: Math.cos(angle),
+    vy: Math.sin(angle),
+    accentIdx: Math.floor(Math.random() * accentColors.length)
+  };
+}
+
+function initPoints(n) {
+  points = Array.from({ length: n }, makePoint);
+}
+
+function step() {
+  // const s = speed * 0.04; // keep it slow/ambient, like "breathing"
+  const diagonal = Math.hypot(width, height);
+  const REFERENCE_DIAGONAL = 1200;
+  const s = speed * 0.012 * (diagonal / REFERENCE_DIAGONAL);
+  for (const p of points) {
+    p.x += p.vx * s;
+    p.y += p.vy * s;
+    if (p.x < 0 || p.x > width) p.vx *= -1;
+    if (p.y < 0 || p.y > height) p.vy *= -1;
+    p.x = Math.min(Math.max(p.x, 0), width);
+    p.y = Math.min(Math.max(p.y, 0), height);
+  }
+}
+
+function draw() {
+  ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = bgFill;
+  ctx.fillRect(0, 0, width, height);
+
+  const delaunay = d3.Delaunay.from(points, d => d.x, d => d.y);
+  const voronoi = delaunay.voronoi([0, 0, width, height]);
+
+  points.forEach((p, i) => {
+    const cell = voronoi.cellPolygon(i);
+    if (!cell) return;
+
+    ctx.beginPath();
+    ctx.moveTo(cell[0][0], cell[0][1]);
+    for (let j = 1; j < cell.length; j++) {
+      ctx.lineTo(cell[j][0], cell[j][1]);
+    }
+    ctx.closePath();
+
+    if (useAccent) {
+      ctx.fillStyle = accentColors[p.accentIdx];
+      ctx.globalAlpha = 0.05;
+      ctx.fill();
+      ctx.globalAlpha = 1;
+    } else {
+      ctx.fillStyle = i % 2 === 0 ? cellFillA : cellFillB;
+      ctx.fill();
+    }
+
+    ctx.strokeStyle = strokeColor;
+    ctx.lineWidth = lineWidthUI / 10;
+    ctx.stroke();
+  });
+}
+
+function loop() {
+  step();
+  draw();
+  requestAnimationFrame(loop);
+}
+
+window.addEventListener('resize', () => {
+  const oldWidth = width;
+  resize();
+  if (width !== oldWidth) initPoints(pointsFor());
+});
+
+resize();
+initPoints(pointsFor());
+loop();
+</script>
+    </div>
+  </main>
+
+  <footer>
+    <div class="content-wide flow flow-large">
+      <ul class="list-inline" role="list">
+        <li><strong>Siga o nosso time:</strong></li>
+        <li>
+          <a href="https://github.com/tpmatlab" target="_blank"><i class="fab fa-github" aria-hidden="true">&thinsp;</i><span class="footer-social-text">GitHub</span></a>
+        </li>
+          <!-- <li>
+            <a href="https://TBT/@MuriloHMoreira" target="_blank"><i class="fab fa-mastodon" aria-hidden="true">&thinsp;</i>Mastodon</a>
+          </li> -->
+        <!-- <li>
+          <a href="https://www.linkedin.com/in/murilo-henrique-moreira" target="_blank"><i class="fab fa-linkedin" aria-hidden="true">&thinsp;</i>LinkedIn</a>
+        </li> -->
+        <li>
+          <a href="https://zenodo.org/communities/tpmat" target="_blank"><i class="ai ai-zenodo-square">&thinsp;</i><span class="footer-social-text">Zenodo</span></a>
+        </li>
+        <li>
+          <a href="https://www.researchgate.net/lab/TBT" target="_blank"><i class="fab fa-researchgate" aria-hidden="true">&thinsp;</i><span class="footer-social-text">ResearchGate</span></a>
+        </li>
+      </ul>
+      <div class="font-small">
+        <p class="text-bold">
+          <a href="https://www.dema.ufscar.br/" target="_blank">Departamento de Engenharia de Materiais</a>  
+          —
+          <a href="https://www.ufscar.br/" target="_blank">Universidade Federal de São Carlos</a>
+          —
+          <a href="https://www.gov.br/planalto/pt-br" target="_blank">Brasil</a>
+        </p>
+        <p>
+          Última atualização em 23 December 2026.
+          Construído com <a href="https://nene.leouieda.com">Nēnē</a> v0.9.0
+          a partir do código-fonte disponível em
+          <a href="https://github.com/tpmatlab/website">tpmatlab/website</a>
+          (<a href="https://github.com/tpmatlab/website/commit/9c09244">9c09244</a>).
+        </p>
+        <p><i><b>Design e filosofia inspirados no <a href="https://www.compgeolab.org/">Computational Oriented Geoscience Lab</a> do <a href="https://www.leouieda.com">Prof. Leonardo Uieda</a></i></b>.</p>
+        <p>
+          Copyright &copy; 2026 Murilo Henrique Moreira.
+          Exceto onde indicado, todo o conteúdo está licenciado sob
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY</a>.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

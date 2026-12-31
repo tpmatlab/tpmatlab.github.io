@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Authorship policy | TPMaT - Transport Phenomena in Materials Team</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <link rel="shortcut icon" href="../../images/favicon.png"/>
+
+  <!-- OpenGraph social media card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Authorship policy | TPMaT - Transport Phenomena in Materials Team" />
+  <meta property="og:description" content="There is currently no topic more important in science than authorship. This page summarizes how we define authorship in the group’s scientific work, as well as our policy on the use of LLMs...." />
+  <meta property="og:image" content="http://tpmatlab.github.io//images/thumbnail.jpg" />
+  <meta property="og:url" content="http://tpmatlab.github.io//en/manual/authorship.html" />
+
+  <!-- Atkinson Hyperlegible fonts -->
+  <link rel="stylesheet" href="../../pkg/atkinson-hyperlegible-next/font.css" />
+  <link rel="stylesheet" href="../../pkg/atkinson-hyperlegible-mono/font.css" />
+
+  <!-- FontAwsome icons -->
+  <link rel="stylesheet" href="../../pkg/fontawesome/css/all.css">
+
+  <!-- Academicons icons -->
+  <link rel="stylesheet" href="../../pkg/academicons-1.9.6/css/academicons.min.css">
+
+  <!-- Andy Bell's CSS reset -->
+  <link rel="stylesheet" href="../../css/reset.css" />
+
+  <!-- Main CSS stylesheet -->
+  <link rel="stylesheet" href="../../css/style.css">
+
+</head>
+
+<body>
+<canvas id="canvas"></canvas>
+
+  <header>
+    <div class="spread content-wide">
+      <a href="../index.html">
+        <img class="brand" src="../../images/tpmat-banner-light.svg" alt="TPMaT - Transport Phenomena in Materials Team">
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+        <i class="fa fa-bars nav-icon-open" aria-hidden="true"></i>
+        <i class="fa fa-xmark nav-icon-close" aria-hidden="true"></i>
+      </label>
+      <nav aria-label="Main">
+        <ul class="list-inline" role="list">
+            <li>
+              <a class=""  href="../"><i class="fa fa-home"></i> Home</a>
+            </li>
+            <li>
+              <a class=""  href="../news/"><i class="fa fa-newspaper"></i> News</a>
+            </li>
+            <li>
+              <a class=""  href="../team/"><i class="fa fa-users"></i> Team</a>
+            </li>
+            <li>
+              <a class=""  href="../research/"><i class="fa fa-flask"></i> Research</a>
+            </li>
+            <li>
+              <a class="active" aria-current="page" href="."><i class="fa fa-book"></i> Manual</a>
+            </li>
+          <li class="lang-selector">
+            <span class="lang-current"><img style="height: auto;" src="/images/flags/en.svg" alt="EN flag">EN</span>
+            <a class="lang-alt" href="../../pt/manual/authorship.html" aria-label="Switch language"><img style="height: auto;" src="/images/flags/pt.svg" alt="PT flag">PT</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flow">
+    <div class="content flow extra-space">
+ <div class="column-container flow">
+    <div class="column-body flow">
+      <h1><i class="fa-solid fa-file-signature title-fa"></i>Authorship policy</h1>
+      <div class="lead">
+<p>There is currently no topic more important in science than <strong>authorship</strong>. This
+page summarizes how we <strong>define authorship</strong> in the group’s scientific work, as
+well as our <strong>policy on the use of LLMs</strong>.</p>
+</div>
+<h1 id="authorship-principles">Authorship principles</h1>
+<ul>
+<li>The authors of each work should be planned <strong>from the very beginning</strong>,
+considering the <a href="https://credit.niso.org"><strong>CRediT</strong></a> roles and the
+contribution of each group member;</li>
+<li>Proposed <strong>changes to authorship</strong> must be discussed with all coauthors
+<strong>before they are implemented</strong>;</li>
+<li>Sharing ideas and/or general information among group members <strong>does not imply
+coauthorship</strong>;</li>
+<li>Concrete contributions that <strong>result in authorship</strong> include: <strong>developing
+code</strong>, <strong>performing experiments</strong>, and <strong>solving problems</strong>;</li>
+<li><strong>All coauthors</strong> must contribute to the <strong>writing</strong>, whether by drafting or
+by reviewing the text;</li>
+<li>External projects already being developed by members <strong>do not require</strong> the
+automatic inclusion of any TPMaT member in the resulting publications;</li>
+<li>If lab resources are used in these external projects, we recommend stating it
+in the <strong>acknowledgments section</strong>, along with all the funding that made the
+work possible;</li>
+<li>In general, keep Murilo <strong>informed about external projects</strong>.</li>
+</ul>
+<h1 id="disclosing-authorship">Disclosing authorship</h1>
+<p>To keep authorship transparent in the group’s code, <strong>every repository</strong> must
+contain an <code>AUTHORS.md</code> file listing the project’s authors. This file must
+include each author’s i) full name, ii) affiliation, and iii) ORCID. In
+addition, <strong>every source code file</strong> must begin with a comment stating the
+author’s name. If the file is <strong>modified by another author</strong>, they must add
+their name to the same comment.</p>
+<p>This information will also be used to assign authorship in the group’s
+<a href="https://zenodo.org/communities/tpmat/"><strong>Zenodo</strong></a> repositories. The order of
+authors in code, repositories, and scientific works will be defined <strong>case by
+case</strong>.</p>
+<h1 id="use-of-llms">Use of LLMs</h1>
+<p>Beyond the challenges of authorship among the humans involved in a project, the
+advent of LLMs (<em>Large Language Models</em>, also known as AI) has brought new
+problems for the transparent attribution of authorship. It has also raised
+<em>intellectual property</em>, <em>educational</em>, <em>ethical</em>, <em>environmental</em>, and
+<em>political</em> issues surrounding the <strong>development</strong> and <strong>use</strong> of these tools.</p>
+<h2 id="our-position">Our position</h2>
+<p>At TPMaT, we see these tools as <a href="https://portal.pucrs.br/wp-content/uploads/2026/12/2026_12_18-pucrs-01-guia_ia_ensino_pesquisa-v01.pdf">sociotechnical systems that are not
+neutral</a>.
+In other words, they are biased tools and products of a complex social context.
+They are also <strong>expensive</strong>, can <strong>create dependence</strong>, and can <strong>hinder the
+development of skills</strong>. For this reason, LLMs must be used <strong>transparently</strong>
+and, above all, <strong>consciously</strong>.</p>
+<h2 id="about-the-costs">About the costs</h2>
+<p>The costs of these tools are enormous. They are <strong>environmental</strong> - due to the
+energy consumed in training the models; <strong>of intellectual property</strong> - due to
+the use of human work for training; <strong>of concentration of power</strong> - as only a
+small number of companies own the most advanced models; and <strong>of dependence</strong> -
+as users may lose their ability to solve problems on their own.</p>
+<p>We must see these tools as shortcuts that are <strong>available for now</strong>, but that
+these companies can easily take away, whether for reasons of <em>cost</em>, <em>strategy</em>,
+or <em>geopolitics</em>. The concept of <a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/"><strong>intellectual
+debt</strong></a> can
+help us understand what using these tools means in the long run. The idea is
+that any tool you use without <strong>fully understanding how it works</strong> creates an
+“<strong>intellectual debt</strong>” that you will eventually have to pay.</p>
+<p>We do not consider the understanding of the LLMs itself (as it is simply
+unconceivable), but rather the understanding of the codes made with total
+or partial help of LLMs which can rapidly generate huge debts.</p>
+<p>This “<em>payment</em>” comes due when the tool cannot meet your needs, when an
+unexpected result appears, or simply when the tool “<strong>breaks</strong>” or is no longer
+available. This last scenario is quite likely, especially considering that most
+of the companies providing LLMs operate on a subscription-based business model
+and have been running at a loss for several years, leading to constant increases
+in the price of tokens (the unit used to measure the use of these tools).</p>
+<p><u><strong>It is therefore crucial to avoid depending on these tools and to use them
+responsibly!</strong></u></p>
+<div class="callout">
+<p><strong>Test your dependence regularly:</strong>
+A quick way to test how much your intellectual work depends on these tools is to
+try working for a while with your computer in <strong>airplane mode</strong>. If you <em>cannot
+carry out your activities</em> without them, it is a sign that you need to take
+ownership of what you are doing and <strong>reduce your intellectual debt</strong>.</p>
+</div>
+<h1 id="in-research">In research</h1>
+<p>Using LLMs or not is the choice of each TPMaT member, always following the
+<a href="https://www.gov.br/capes/pt-br/assuntos/noticias/capes-publica-portaria-com-diretrizes-para-o-uso-da-inteligencia-artificial-na-pos-graduacao-e-em-pesquisas">existing CAPES
+rules</a>
+and any rules defined by <strong>PPGCEM</strong> and <strong>UFSCar</strong>. It is important to set aside
+any attempt to <em>anthropomorphize</em> LLMs: no “AI” is an author, and any result
+generated by an LLM is the <strong>responsibility of the researcher who wrote the
+<em>prompt</em></strong>. In our code, we follow a protocol we developed ourselves, called
+<a href="https://github.com/MuriloHMoreira/POSSE"><strong>POSSE</strong></a>, which records the
+<strong>origin</strong> of each file and its “<strong>level of possession</strong>” (i.e., level of
+review) by a human being.</p>
+<p>The goal is for <em>any researcher</em>, regardless of experience, to be able to
+<strong>explain in detail every piece of code generated or modified by AI</strong>. Only then
+is the code <strong>backed by real authorship</strong>: the researcher has taken ownership of
+its logic and is able to <em>interpret</em> and <em>improve</em> it.</p>
+<p>In texts, the use of LLMs must <strong>always</strong> be declared <strong>transparently</strong>,
+including which tool was used, its version, and the purpose. Confidential
+material, or third-party material <strong>without explicit permission</strong>, must not be
+included in prompts or entered into LLM tools <strong>of any kind</strong>.</p>
+<p>Students, <strong>especially undergraduate researchers</strong>, are encouraged to try to
+solve problems on their own before turning to LLMs. As <a href="https://revistapesquisa.fapesp.br/curtir-o-caminho/">Dr. Altay de
+Souza</a> suggests, AI is like
+a cable car that quickly takes students to the top. However, we must not forget
+that “<em>only those who climbed the trail know what the summit truly represents</em>”
+(our translation).</p>
+<p>We also suggest that students always share their conversations with LLMs with
+Murilo and their colleagues in the group, to exchange <strong>tips</strong> and <strong>guidance</strong>.</p>
+<p>Finally, the position of <strong>external collaborators</strong> always <strong>takes priority</strong>:
+if any coauthor of a project objects to the use of LLMs, their use is not
+allowed within that project.</p>
+<p>At TPMaT, using LLMs or not is <strong>each member’s choice</strong>. Refusing them is as
+legitimate as adopting them and <em>is not a disadvantage</em>. Those who do use them,
+however, <strong>try on their own first</strong> and, <strong>when necessary</strong>, use them
+<strong>consciously</strong>, <strong>following the rules in force</strong>, <strong>checking the results</strong>, and
+<strong>answering for them</strong>. They also always declare the tool, its version, and the
+purpose. Declaring the use of LLMs does not erase their heavy costs, but it
+allows us to talk about them honestly.</p>
+<h2 id="some-references-on-the-topic">Some references on the topic</h2>
+<ol>
+<li>CAPES (2026). Ordinance No. 494, of December 10, 2026: guidelines for the use
+of artificial intelligence in graduate studies and research (in Portuguese).
+<a href="https://www.gov.br/capes/pt-br/assuntos/noticias/capes-publica-portaria-com-diretrizes-para-o-uso-da-inteligencia-artificial-na-pos-graduacao-e-em-pesquisas">News</a>
+and <a href="https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/portaria-ia-capes.pdf/@@display-file/file">full text</a>.</li>
+<li>PUCRS (2026). <em>Guia Institucional de Inteligência Artificial da PUCRS para
+Ensino e Pesquisa</em>, version 1.0 (in Portuguese).
+<a href="https://portal.pucrs.br/wp-content/uploads/2026/12/2026_12_18-pucrs-01-guia_ia_ensino_pesquisa-v01.pdf">PDF</a>
+and <a href="https://portal.pucrs.br/sobre-a-pucrs/guias-de-inteligencia-artificial/">all guides</a>.</li>
+<li>Nassi-Calò, L. (2026). <em>Avaliação por pares realizada por IA supera as
+melhores feitas por humanos</em>. SciELO em Perspectiva (in Portuguese).
+<a href="https://blog.scielo.org/blog/2026/12/07/avaliacao-por-pares-realizada-por-ia-supera-as-melhores-feitas-por-humanos/">Link</a>.
+Discusses King, G. and Worthington, S. (2026), <em>AI Article Reviews Dominate
+Human Peer Reviews at Their Best: Evidence and Policy Choices</em> (working
+paper, not yet peer reviewed).</li>
+<li>O’Sullivan, J. (2026). <em>Intellectual Debt After Generative AI</em>. Noema.
+<a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Link</a>.</li>
+<li>Alves, G. (2026). <em>Curtir o caminho</em>. Pesquisa FAPESP, issue 368 (in
+Portuguese). <a href="https://revistapesquisa.fapesp.br/curtir-o-caminho/">Link</a>.</li>
+<li>Hufkens, K. (2024). <em>Good AI, bad AI</em>.
+<a href="https://khufkens.com/posts/good-AI-bad-AI/">Link</a>.</li>
+</ol>
+
+      <hr>
+      <blockquote>
+      <p><strong>Credit and terms of reuse:</strong> This manual is adapted from the <a target="_blank" href="https://www.compgeolab.org/manual/">Computer-Oriented Geoscience Lab manual</a>, which is licensed
+<a target="_blank" href="https://creativecommons.org/licenses/by/4.0/">Creative
+Commons Attribution 4.0 International (CC BY 4.0)</a>. The present manual contents are also available under the same <a target="_blank" href="https://creativecommons.org/licenses/by/4.0">license</a> license.
+</p>
+      </blockquote>
+    </div>
+    <div class="column-nav flow">
+      <nav class="flow" aria-label="Manual">
+          <p class="text-bold font-large">
+            <i class="fas fa-list fa-sm" aria-hidden="true"></i>
+            Handbook
+          </p>
+          <ol class="flow">
+                <li><a href="coc.html"><i class="fa-solid fa-scroll title-fa"></i>Code of conduct</a></li>
+                <li><a href="open-science.html"><i class="ai ai-osf title-fa"></i>Open science <i class="fa-solid fa-person-digging building-color"></i></a></li>
+                <li><a href="expectations.html"><i class="fa-solid fa-people-carry-box title-fa"></i>Expectations</a></li>
+                <li class="active"><a aria-current="page" href="authorship.html"><i class="fa-solid fa-file-signature title-fa"></i>Authorship policy </a></li>
+          </ol>
+          <p class="text-bold font-large">
+            <i class="fas fa-list fa-sm" aria-hidden="true"></i>
+            Guides
+          </p>
+          <ol class="flow">
+                <li><a href="join.html"><i class="fa-solid fa-people-robbery title-fa"></i>Joining the lab</a></li>
+                <li><a href="getting-started.html"><i class="fa-solid fa-flag-checkered title-fa"></i>Getting started <i class="fa-solid fa-person-digging building-color"></i></a></li>
+                <li><a href="communication.html"><i class="fa-solid fa-paper-plane title-fa"></i>Communication</a></li>
+                <li><a href="health.html"><i class="fa-solid fa-hand-holding-medical title-fa"></i>Health and well-being</a></li>
+                <li><a href="computing.html"><i class="fa-solid fa-laptop-code title-fa"></i>Computer setup</a></li>
+                <li><a href="resources.html"><i class="fa-solid fa-link title-fa"></i>Nice resources <i class="fa-solid fa-person-digging building-color"></i></a></li>
+          </ol>
+        <div class="extra-space-xs">
+          <a aria-current="page" href="index.html">
+            <i class="fas fa-arrow-left fa-sm" aria-hidden="true"></i>
+            Back to the manual
+          </a>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+
+
+
+<div class="callout" style="font-size: 1rem;"><i class="fa fa-info-circle" aria-hidden="true"></i>&thinsp;<b>The background of this page is inspired by the microstructure of materials using a Voronoi diagram to represent grain boundary evolution.</b></div>
+
+
+<script>
+const canvas = document.getElementById('canvas');
+const ctx = canvas.getContext('2d');
+
+let width, height;
+let points = [];
+const pointsFor = () => Math.round(width * height / 7900 * 2);
+let speed = 4;      // 1-20 slider -> scaled down
+let lineWidthUI = 8;
+let useAccent = false;
+
+// TPMaT logo-derived accent palette (used sparingly, low opacity)
+const accentColors = ['#E8322A', '#2F6FE0', '#4CAF6E', '#F5B921'];
+
+// Neutral palette in the CompGeoLab spirit
+const bgFill = '#ffffff';
+// const cellFillA = '#ffffff';
+// const cellFillB = '#ffffff';
+const cellFillA = '#ffffff';
+const cellFillB = 'rgba(30,144,255,0.05)';
+const strokeColor = 'rgba(30,30,30,0.08)';
+
+function resize() {
+  width = window.innerWidth;
+  height = window.innerHeight;
+  canvas.width = width * devicePixelRatio;
+  canvas.height = height * devicePixelRatio;
+  canvas.style.width = width + 'px';
+  canvas.style.height = height + 'px';
+  ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
+}
+
+function makePoint() {
+  const angle = Math.random() * Math.PI * 2;
+  return {
+    x: Math.random() * width,
+    y: Math.random() * height,
+    vx: Math.cos(angle),
+    vy: Math.sin(angle),
+    accentIdx: Math.floor(Math.random() * accentColors.length)
+  };
+}
+
+function initPoints(n) {
+  points = Array.from({ length: n }, makePoint);
+}
+
+function step() {
+  // const s = speed * 0.04; // keep it slow/ambient, like "breathing"
+  const diagonal = Math.hypot(width, height);
+  const REFERENCE_DIAGONAL = 1200;
+  const s = speed * 0.012 * (diagonal / REFERENCE_DIAGONAL);
+  for (const p of points) {
+    p.x += p.vx * s;
+    p.y += p.vy * s;
+    if (p.x < 0 || p.x > width) p.vx *= -1;
+    if (p.y < 0 || p.y > height) p.vy *= -1;
+    p.x = Math.min(Math.max(p.x, 0), width);
+    p.y = Math.min(Math.max(p.y, 0), height);
+  }
+}
+
+function draw() {
+  ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = bgFill;
+  ctx.fillRect(0, 0, width, height);
+
+  const delaunay = d3.Delaunay.from(points, d => d.x, d => d.y);
+  const voronoi = delaunay.voronoi([0, 0, width, height]);
+
+  points.forEach((p, i) => {
+    const cell = voronoi.cellPolygon(i);
+    if (!cell) return;
+
+    ctx.beginPath();
+    ctx.moveTo(cell[0][0], cell[0][1]);
+    for (let j = 1; j < cell.length; j++) {
+      ctx.lineTo(cell[j][0], cell[j][1]);
+    }
+    ctx.closePath();
+
+    if (useAccent) {
+      ctx.fillStyle = accentColors[p.accentIdx];
+      ctx.globalAlpha = 0.05;
+      ctx.fill();
+      ctx.globalAlpha = 1;
+    } else {
+      ctx.fillStyle = i % 2 === 0 ? cellFillA : cellFillB;
+      ctx.fill();
+    }
+
+    ctx.strokeStyle = strokeColor;
+    ctx.lineWidth = lineWidthUI / 10;
+    ctx.stroke();
+  });
+}
+
+function loop() {
+  step();
+  draw();
+  requestAnimationFrame(loop);
+}
+
+window.addEventListener('resize', () => {
+  const oldWidth = width;
+  resize();
+  if (width !== oldWidth) initPoints(pointsFor());
+});
+
+resize();
+initPoints(pointsFor());
+loop();
+</script>
+    </div>
+  </main>
+
+  <footer>
+    <div class="content-wide flow flow-large">
+      <ul class="list-inline" role="list">
+        <li><strong>Follow the lab:</strong></li>
+        <li>
+          <a href="https://github.com/tpmatlab" target="_blank"><i class="fab fa-github" aria-hidden="true">&thinsp;</i><span class="footer-social-text">GitHub</span></a>
+        </li>
+          <!-- <li>
+            <a href="https://TBT/@MuriloHMoreira" target="_blank"><i class="fab fa-mastodon" aria-hidden="true">&thinsp;</i>Mastodon</a>
+          </li> -->
+        <!-- <li>
+          <a href="https://www.linkedin.com/in/murilo-henrique-moreira" target="_blank"><i class="fab fa-linkedin" aria-hidden="true">&thinsp;</i>LinkedIn</a>
+        </li> -->
+        <li>
+          <a href="https://zenodo.org/communities/tpmat" target="_blank"><i class="ai ai-zenodo-square">&thinsp;</i><span class="footer-social-text">Zenodo</span></a>
+        </li>
+        <li>
+          <a href="https://www.researchgate.net/lab/TBT" target="_blank"><i class="fab fa-researchgate" aria-hidden="true">&thinsp;</i><span class="footer-social-text">ResearchGate</span></a>
+        </li>
+      </ul>
+      <div class="font-small">
+        <p class="text-bold">
+          <a href="https://www.dema.ufscar.br/en/home?set_language=en" target="_blank">Departamento de Engenharia de Materiais</a>  
+          —
+          <a href="https://www.ufscar.br/foreign-visitor/about-ufscar" target="_blank">Universidade Federal de São Carlos</a>
+          —
+          <a href="https://www.gov.br/planalto/en" target="_blank">Brasil</a>
+        </p>
+        <p>
+          Last updated on 31 December 2026.
+          Built with <a href="https://nene.leouieda.com">Nēnē</a> v0.9.0
+          from source code at
+          <a href="https://github.com/tpmatlab/website">tpmatlab/website</a>
+          (<a href="https://github.com/tpmatlab/website/commit/4ebf6b8">4ebf6b8</a>).
+        </p>
+        <p><i><b>Design and philosophy inspired by <a href="https://www.leouieda.com">Prof. Leonardo Uieda's</a> <a href="https://www.compgeolab.org/">Computational Oriented Geoscience Lab</a></i></b>.</p>
+        <p>
+          Copyright &copy; 2026 Murilo Henrique Moreira.
+          Except where otherwise noted, all content is licensed
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY</a>.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
